@@ -20,6 +20,8 @@ En la programación reactiva, el Publisher es el que se encarga de emitir el flu
 **Por lo tanto, podemos decir que la programación reactiva se basa en 3 conceptos clave**
 
 
+
+***
 **1. Publisher:** También llamados Observables. Estos objetos son los que emiten el flujo de datos.
 **2. Suscriber:** También llamados Observers. Estos objetos son a los que se les notifican los cambios en el flujo de datos que emite el Publisher.
 **3. Schedulers:** Es el componente que administra la concurrencia. Se encarga de indicarle a los Publishers y Suscribers en qué thread deben ejecutarse.
