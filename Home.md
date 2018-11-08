@@ -22,9 +22,10 @@ En la programación reactiva, el Publisher es el que se encarga de emitir el flu
 
 
 ***
-*Publisher: También llamados Observables. Estos objetos son los que emiten el flujo de datos.
-*Suscriber: También llamados Observers. Estos objetos son a los que se les notifican los cambios en el flujo de datos que emite el Publisher.
-*Schedulers: Es el componente que administra la concurrencia. Se encarga de indicarle a los Publishers y Suscribers en qué thread deben ejecutarse.
+
+* Publisher: También llamados Observables. Estos objetos son los que emiten el flujo de datos.
+* Suscriber: También llamados Observers. Estos objetos son a los que se les notifican los cambios en el flujo de datos que emite el Publisher.
+* Schedulers: Es el componente que administra la concurrencia. Se encarga de indicarle a los Publishers y Suscribers en qué thread deben ejecutarse.
 
 
 Su concepción y evolución ha ido ligada a la publicación del Reactive Manifesto, que establecía las bases de los sistemas reactivos, los cuales deben ser:
