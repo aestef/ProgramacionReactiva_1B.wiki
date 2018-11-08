@@ -16,22 +16,17 @@ Esto quiere decir, que la programación reactiva se sustenta en la programación
 
 En la programación reactiva, el Publisher es el que se encarga de emitir el flujo de datos y propaga el cambio (notifica) a los Suscribers.
 
-
+***
 **Por lo tanto, podemos decir que la programación reactiva se basa en 3 conceptos clave**
 
-
-
-***
-
-* Publisher: También llamados Observables. Estos objetos son los que emiten el flujo de datos.
-* Suscriber: También llamados Observers. Estos objetos son a los que se les notifican los cambios en el flujo de datos que emite el Publisher.
-* Schedulers: Es el componente que administra la concurrencia. Se encarga de indicarle a los Publishers y Suscribers en qué thread deben ejecutarse.
-
+* **Publisher:** También llamados Observables. Estos objetos son los que emiten el flujo de datos.
+* **Suscriber:** También llamados Observers. Estos objetos son a los que se les notifican los cambios en el flujo de datos que emite el Publisher.
+* **Schedulers:** Es el componente que administra la concurrencia. Se encarga de indicarle a los Publishers y Suscribers en qué thread deben ejecutarse.
 
 Su concepción y evolución ha ido ligada a la publicación del Reactive Manifesto, que establecía las bases de los sistemas reactivos, los cuales deben ser:
 * **Responsivos:**  aseguran la calidad del servicio cumpliendo unos tiempos de respuesta establecidos.
 * **Resilientes:** se mantienen responsivos incluso cuando se enfrentan a situaciones de error.
-* **Elásticos: **se mantienen responsivos incluso ante aumentos en la carga de trabajo.
+* **Elásticos:** se mantienen responsivos incluso ante aumentos en la carga de trabajo.
 Orientados a mensajes: minimizan el acoplamiento entre componentes al establecer interacciones basadas en el intercambio de mensajes de manera asíncrona [1].
 
 Este paradigma tiene dos objetivos principales:
@@ -39,9 +34,9 @@ Este paradigma tiene dos objetivos principales:
 2. Hacer más sencillo el trabajar con flujos asíncronos de datos.
 
 El modelo de programación reactiva ha evolucionado de manera significativa desde su concepción en 2010. Las librerías que lo implementan se clasifican en generaciones de acuerdo a su grado de madurez:
-**Generación 0:** java.util.Observable/Observer proporcionaban la base de uso del patrón Observer del Gang of Four. Tienen los inconvenientes de su simplicidad y falta de opciones de composición.
-**1ª Generación:** en 2010 Microsoft publica RX.NET, que en 2013 sería portado a entorno Java a través de la librería RxJava. Evolucionó el concepto de Observable/Observer incorporando la composición de operaciones, pero presentaba limitaciones arquitectónicas.
-**2ª Generación: **se solucionan los problemas de backpressure y se introducen dos nuevas interfaces: Subscriber y Producer.
-**3ª y 4ª Generación: **se caracterizan principalmente por haber eliminado la incompatibilidad entre las múltiples librerías del ecosistema reactive a través de la adopción de la especificación Reactive Streams, que fija dos clases base Publisher y Subscriber. Entran dentro de esta generación proyectos como RxJava 2.x, Project Reactor y Akka Streams.
+* **Generación 0:** java.util.Observable/Observer proporcionaban la base de uso del patrón Observer del Gang of Four. Tienen los inconvenientes de su simplicidad y falta de opciones de composición.
+* **1ª Generación:** en 2010 Microsoft publica RX.NET, que en 2013 sería portado a entorno Java a través de la librería RxJava. Evolucionó el concepto de Observable/Observer incorporando la composición de operaciones, pero presentaba limitaciones arquitectónicas.
+* **2ª Generación: **se solucionan los problemas de backpressure y se introducen dos nuevas interfaces: Subscriber y Producer.
+* **3ª y 4ª Generación: **se caracterizan principalmente por haber eliminado la incompatibilidad entre las múltiples librerías del ecosistema reactive a través de la adopción de la especificación Reactive Streams, que fija dos clases base Publisher y Subscriber. Entran dentro de esta generación proyectos como RxJava 2.x, Project Reactor y Akka Streams.
 
 La Programación reactiva, nos brinda la posibilidad de convertir casi cualquier cosa a flujos (como variables, propiedades, entradas de usuario, cachés, etc.) para administrarla de forma asíncrona. Además de eso, también nos da una manera fácil de manejar los errores. Una tarea que suele ser una tarea difícil dentro de la programación asíncrona. La programación reactiva hace que nuestro código sea más flexible, legible, fácil de mantener y fácil de escribir.
