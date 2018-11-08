@@ -44,3 +44,7 @@ El modelo de programación reactiva ha evolucionado de manera significativa desd
 * **3ª y 4ª Generación:** se caracterizan principalmente por haber eliminado la incompatibilidad entre las múltiples librerías del ecosistema reactive a través de la adopción de la especificación Reactive Streams, que fija dos clases base Publisher y Subscriber. Entran dentro de esta generación proyectos como RxJava 2.x, Project Reactor y Akka Streams.
 
 La Programación reactiva, nos brinda la posibilidad de convertir casi cualquier cosa a flujos (como variables, propiedades, entradas de usuario, cachés, etc.) para administrarla de forma asíncrona. Además de eso, también nos da una manera fácil de manejar los errores. Una tarea que suele ser una tarea difícil dentro de la programación asíncrona. La programación reactiva hace que nuestro código sea más flexible, legible, fácil de mantener y fácil de escribir.
+
+#  Bibliografía
+
+ **[1]** https://profile.es/blog/que-es-la-programacion-reactiva-una-introduccion/
