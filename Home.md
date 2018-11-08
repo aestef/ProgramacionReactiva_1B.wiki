@@ -29,9 +29,9 @@ En la programación reactiva, el Publisher es el que se encarga de emitir el flu
 
 
 Su concepción y evolución ha ido ligada a la publicación del Reactive Manifesto, que establecía las bases de los sistemas reactivos, los cuales deben ser:
-*** Responsivos:** aseguran la calidad del servicio cumpliendo unos tiempos de respuesta establecidos.
-*** Resilientes:** se mantienen responsivos incluso cuando se enfrentan a situaciones de error.
-*** Elásticos: **se mantienen responsivos incluso ante aumentos en la carga de trabajo.
+* **Responsivos:**  aseguran la calidad del servicio cumpliendo unos tiempos de respuesta establecidos.
+* **Resilientes:** se mantienen responsivos incluso cuando se enfrentan a situaciones de error.
+* **Elásticos: **se mantienen responsivos incluso ante aumentos en la carga de trabajo.
 Orientados a mensajes: minimizan el acoplamiento entre componentes al establecer interacciones basadas en el intercambio de mensajes de manera asíncrona [1].
 
 Este paradigma tiene dos objetivos principales:
