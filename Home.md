@@ -56,6 +56,14 @@ El modelo de programación reactiva ha evolucionado de manera significativa desd
 
 La Programación reactiva, nos brinda la posibilidad de convertir casi cualquier cosa a flujos (como variables, propiedades, entradas de usuario, cachés, etc.) para administrarla de forma asíncrona. Además de eso, también nos da una manera fácil de manejar los errores. Una tarea que suele ser una tarea difícil dentro de la programación asíncrona. La programación reactiva hace que nuestro código sea más flexible, legible, fácil de mantener y fácil de escribir.
 
+# Beneficios de la programación reactiva
+> 
+** Escalabilidad **
+Usando programación reactiva obtenemos una implementación débilmente acoplada escalable y que tiende a aislar los fallos. La escalabilidad se refiere a la capacidad de escalar horizontalmente y de forma rápida, anticipándose al manejo del número de eventos asociados con big data – de millones a billones de eventos entrantes.
+** Ahorro **
+La utilización eficiente de los recursos, deriva en gastar menos dinero en servidores y centros de datos. La promesa de la programación reactiva es que se puede hacer más con menos. Específicamente puedes procesar cargas de trabajo más altas con menos hilos. Para el problema correcto, los efectos son drásticos.
+
+
 #  Bibliografía
 
  **[1]** https://profile.es/blog/que-es-la-programacion-reactiva-una-introduccion/
