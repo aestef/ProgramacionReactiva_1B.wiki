@@ -2,10 +2,7 @@
 
 >  *Objetivo General:*
 
-Conocer el funcionamiento de la Programación Reactiva y en donde se aplica.
-
->  *Objetivos Específicos:*
-* Conocer cómo se puede realizar cambios en un sistema requiriendo la menor cantidad de esfuerzo, posteriormente realizar un tutorial explicando la funcionalidad de la programación reactiva  
+Conocer el funcionamiento de la Programación Reactiva y en donde se aplica y realizar un tutorial explicando la funcionalidad de la programación reactiva.
 
 > *Introducción*
 
@@ -61,6 +58,17 @@ La Programación reactiva, nos brinda la posibilidad de convertir casi cualquier
 Usando programación reactiva obtenemos una implementación débilmente acoplada escalable y que tiende a aislar los fallos. La escalabilidad se refiere a la capacidad de escalar horizontalmente y de forma rápida, anticipándose al manejo del número de eventos asociados con big data – de millones a billones de eventos entrantes.
 * **Ahorro:**
 La utilización eficiente de los recursos, deriva en gastar menos dinero en servidores y centros de datos. La promesa de la programación reactiva es que se puede hacer más con menos. Específicamente puedes procesar cargas de trabajo más altas con menos hilos. Para el problema correcto, los efectos son drásticos.
+
+
+# RxJava
+RxJava es una implementación de Java VM de ReactiveX (Reactive Extensions) : una biblioteca para componer programas asíncronos y basados ​​en eventos mediante el uso de secuencias observables.
+
+Cuando se realiza una subscripción , se crea un objeto Subscription que nos da acceso al control sobre el flujo de la información, permitiendo saber si hay elementos subscritos o terminar la conexión.
+
+RxJava trata de ser muy ligero. Se implementa como un solo JAR que se enfoca solo en la abstracción observable y en las funciones relacionadas de orden superior.
+
+## Suscripción
+Cuando se realiza una subscripción , se crea un objeto Subscription que nos da acceso al control sobre el flujo de la información, permitiendo saber si hay elementos subscritos o terminar la conexión.
 
 
 #  Bibliografía
