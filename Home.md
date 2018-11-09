@@ -8,6 +8,18 @@ Conocer el funcionamiento de la Programación Reactiva y en donde se aplica.
 
 *  
 
+> *Introducción*
+	Los orígenes de la programación reactiva probablemente se remontan a la década de 1970 o incluso antes, por lo que no hay nada nuevo acerca de la idea, pero ahora están resonando en la empresa moderna.
+
+Esta resonancia ha llegado al mismo tiempo que el auge de los microservicios y la ubicuidad de los procesadores multi-core.
+
+Estos cambios están sucediendo porque los requisitos de las aplicaciones han cambiado drásticamente en los últimos años. Hace solo unos años, una aplicación grande tenía decenas de servidores, segundos de tiempo de respuesta, horas de mantenimiento sin conexión y gigabytes de datos.
+
+Hoy las aplicaciones se implementan en todo, desde dispositivos móviles hasta clusters basados en la nube que ejecutan miles de procesadores multi-core.
+
+Los usuarios esperan tiempos de respuesta de milisegundos y un tiempo de actividad del 100%. Los datos se miden en Petabytes. Las arquitecturas de software de ayer simplemente no satisfacen las demandas de hoy.
+
+
 # Estado del Arte
 >
 La programación reactiva es un paradigma de programación orientado al flujo de datos (streams) finitos e infinitos y la propagación del cambio, todo de forma asíncrona.
