@@ -5,8 +5,7 @@
 Conocer el funcionamiento de la Programación Reactiva y en donde se aplica.
 
 >  *Objetivos Específicos:*
-
-*  
+* Conocer cómo se puede realizar cambios en un sistema requiriendo la menor cantidad de esfuerzo, posteriormente realizar un tutorial explicando la funcionalidad de la programación reactiva  
 
 > *Introducción*
 
@@ -58,9 +57,9 @@ La Programación reactiva, nos brinda la posibilidad de convertir casi cualquier
 
 # Beneficios de la programación reactiva
 > 
-* **Escalabilidad**
+* **Escalabilidad:**
 Usando programación reactiva obtenemos una implementación débilmente acoplada escalable y que tiende a aislar los fallos. La escalabilidad se refiere a la capacidad de escalar horizontalmente y de forma rápida, anticipándose al manejo del número de eventos asociados con big data – de millones a billones de eventos entrantes.
-* **Ahorro**
+* **Ahorro:**
 La utilización eficiente de los recursos, deriva en gastar menos dinero en servidores y centros de datos. La promesa de la programación reactiva es que se puede hacer más con menos. Específicamente puedes procesar cargas de trabajo más altas con menos hilos. Para el problema correcto, los efectos son drásticos.
 
 
