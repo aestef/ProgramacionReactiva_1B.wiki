@@ -1,6 +1,6 @@
 #  Programación Reactiva 
 
-![titulo](https://www.dropbox.com/s/juclwe7867kgtu0/Captura%20de%20pantalla%202018-11-20%2023.00.11.png?dl=0) : Imagen y texto alternativo
+![titulo](https://www.dropbox.com/s/juclwe7867kgtu0/Captura%20de%20pantalla%202018-11-20%2023.00.11.png) : Imagen y texto alternativo
 
 
 >  *Objetivo General:*
