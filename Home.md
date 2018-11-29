@@ -1,5 +1,8 @@
 #  Programación Reactiva 
 
+![titulo](https://www.dropbox.com/s/juclwe7867kgtu0/Captura%20de%20pantalla%202018-11-20%2023.00.11.png?dl=0) : Imagen y texto alternativo
+
+
 >  *Objetivo General:*
 
 Conocer el funcionamiento de la Programación Reactiva y en donde se aplica y realizar un tutorial explicando la funcionalidad de la programación reactiva.
