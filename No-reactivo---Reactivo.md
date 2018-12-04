@@ -50,8 +50,9 @@ En un proyecto de Gradle se debe agregar lo siguiente:
 Una vez instaladas las dependencias vamos a descargar las dependencias 
 
 > 2. Descarga de dependencia de rxjava
+![desc](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/4-9.png)
 
-Una de las ventajas de usar las RxJava es que podemos suscribirnos usando Subscribe especificando únicamente las acciones que vamos a realizar cada vez que se llame al método “call”.
+> Una de las ventajas de usar las RxJava es que podemos suscribirnos usando Subscribe especificando únicamente las acciones que vamos a realizar cada vez que se llame al método “call”.
 
 Ahora vamos a crear un Observable y subscribirnos a él, como se puede observar en el siguiente código
 ```java
