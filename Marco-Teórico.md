@@ -1,11 +1,14 @@
 ![MarcoT](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/Imagen4-3.png)
 
 La programación reactiva es un paradigma de programación orientado al flujo de datos (streams) finitos e infinitos y la propagación del cambio, todo de forma asíncrona [2]. Ayudando de esta forma a que la aplicación no se “congele”, mientras se espera la carga de un flujo de datos. Esto quiere decir, que la programación reactiva se sustenta en la programación funcional, en el patrón de diseño Observer, donde se tiene un Observable y uno o más Observers (mediante los suscribers) que reciben notificaciones cuando el Observable emite nuevos datos. 
-A continuación, se describe los principales componentes de la Programación Reactiva:
 
-Observable:  son los objetos que emiten un flujo de datos.
-Observers: son objetos a los que se les notifican los cambios en el flujo de datos que emite el Observable.
-Schedulers: componente que administra la concurrencia. Se encarga de indicarle a los Observables y Observers en qué hilo (thread) deben ejecutarse.
+***
+
+**A continuación, se describe los principales componentes de la Programación Reactiva:**
+
+* **Observable:**  son los objetos que emiten un flujo de datos.
+* **Observers:** son objetos a los que se les notifican los cambios en el flujo de datos que emite el Observable.
+* **Schedulers:** componente que administra la concurrencia. Se encarga de indicarle a los Observables y Observers en qué hilo (thread) deben ejecutarse.
 
 ![P-reactiva](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/Imagen4-4.png)
 
@@ -23,9 +26,9 @@ Reaccionan a los usuarios (Responsivos): aseguran la calidad del servicio cumpli
 * **Beneficios de la programación reactiva**
 
 > 
-_**Escalabilidad**_
+* _**Escalabilidad**_
 Usando programación reactiva obtenemos una implementación débilmente acoplada escalable y que tiende a aislar los fallos. La escalabilidad se refiere a la capacidad de escalar horizontalmente y de forma rápida, anticipándose al manejo del número de eventos asociados con big data – de millones a billones de eventos entrantes.
-_**Ahorro**_
+* _**Ahorro**_
 La utilización eficiente de los recursos, deriva en gastar menos dinero en servidores y centros de datos. La promesa de la programación reactiva es que se puede hacer más con menos. Específicamente puedes procesar cargas de trabajo más altas con menos hilos. Para el problema correcto, los efectos son drásticos.
 
 
