@@ -33,3 +33,18 @@ public class Parte1 {
 ![cap](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/4-6.PNG)
 ***
 Como podemos visualizar tenemos un arreglo y sacamos los valores de él para imprimirlos a consola.
+> Algo reactivo
+Comenzaremos por convertir nuestros datos a un flujo de datos, para esto nos ayudaremos con el uso de RxJava y Observables. **** PASOS
+> 1. Para usar RxJava en nuestro proyecto Maven, necesitaremos agregar la siguiente dependencia a nuestro pom.xml:
+![POM](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/pom.PNG)
+![POM2](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/pom2.PNG)
+ En un proyecto de Gradle se debe agregar lo siguiente:
+![gradle](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/gradle.PNG)
+
+Una vez instaladas las dependencias vamos a descargar las dependencias 
+
+> 2. Descarga de dependencia de rxjava
+
+Una de las ventajas de usar las RxJava es que podemos suscribirnos usando Subscribe especificando únicamente las acciones que vamos a realizar cada vez que se llame al método “call”.
+
+Ahora vamos a crear un Observable y subscribirnos a el. Ver [EJEMPLO1](https://github.com/aestef/ProgramacionReactiva_1B/wiki/Reactivo-No-reactivo)
