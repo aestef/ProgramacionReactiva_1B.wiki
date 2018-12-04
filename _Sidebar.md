@@ -1,1 +1,1 @@
-![rxjava](https://www.google.com.ec/url?sa=i&source=images&cd=&ved=2ahUKEwjwl9e6-oTfAhUwwVkKHZC2DTIQjRx6BAgBEAU&url=https%3A%2F%2Fblog.gojekengineering.com%2Fmulti-threading-like-a-boss-in-android-with-rxjava-2-b8b7cf6eb5e2&psig=AOvVaw1reFTtvxQ_4jRlZhoxvgny&ust=1543971035097105)
+![](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/1_HDxfd3bSPwgdQ9A3TthVYA.png?raw=true)
