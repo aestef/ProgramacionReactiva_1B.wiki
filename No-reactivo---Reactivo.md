@@ -36,9 +36,11 @@ Como podemos visualizar tenemos un arreglo y sacamos los valores de él para imp
 > Algo reactivo
 Comenzaremos por convertir nuestros datos a un flujo de datos, para esto nos ayudaremos con el uso de RxJava y Observables. **** PASOS
 > 1. Para usar RxJava en nuestro proyecto Maven, necesitaremos agregar la siguiente dependencia a nuestro pom.xml:
+***
 ![POM](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/pom.PNG)
 ![POM2](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/pom2.PNG)
- En un proyecto de Gradle se debe agregar lo siguiente:
+***
+En un proyecto de Gradle se debe agregar lo siguiente:
 ![gradle](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/gradle.PNG)
 
 Una vez instaladas las dependencias vamos a descargar las dependencias 
