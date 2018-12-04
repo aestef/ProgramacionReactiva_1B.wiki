@@ -1,1 +1,2 @@
-![](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/1_HDxfd3bSPwgdQ9A3TthVYA.png?raw=true)
+[Introducción](https://github.com/aestef/ProgramacionReactiva_1B/wiki)
+[Conceptos Básicos](https://github.com/aestef/ProgramacionReactiva_1B/wiki/Marco-Te%C3%B3rico)
