@@ -29,5 +29,7 @@ public class Parte1 {
 ```
 ***
 > Al ejecutarlo obtendremos algo como esto:
+***
 ![cap](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/4-6.PNG)
+***
 Como podemos visualizar tenemos un arreglo y sacamos los valores de él para imprimirlos a consola.
