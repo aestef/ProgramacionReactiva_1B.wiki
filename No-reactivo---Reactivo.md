@@ -1,4 +1,4 @@
-No reactivo
+## No reactivo
 
 Para comenzar vamos a ver un ejemplo de algo que no es reactivo. Comencemos por un arreglo de datos String:
 
@@ -32,11 +32,16 @@ public class Parte1 {
 > 
 ![cap](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/4-6.PNG)
 > Como podemos visualizar tenemos un arreglo y sacamos los valores de él para imprimirlos a consola.
-> Algo reactivo
-Comenzaremos por convertir nuestros datos a un flujo de datos, para esto nos ayudaremos con el uso de RxJava y Observables. **** PASOS
+>
+***
+## Algo reactivo
+Comenzaremos por convertir nuestros datos a un flujo de datos, para esto nos ayudaremos con el uso de RxJava y Observables.
+>  
+### PASOS
 > 1. Para usar RxJava en nuestro proyecto Maven, necesitaremos agregar la siguiente dependencia a nuestro pom.xml:
 ***
 ![POM](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/pom.PNG)
+***
 ![POM2](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/pom2.PNG)
 ***
 En un proyecto de Gradle se debe agregar lo siguiente:
