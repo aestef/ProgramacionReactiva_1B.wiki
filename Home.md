@@ -1,6 +1,6 @@
 ![tittle](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/Imagen4.png) 
 
-![objetivos](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/Imagen5.png)
+![objetivos](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/Imagen6.png)
 
 >  *Objetivo General:*
 
