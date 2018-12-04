@@ -50,8 +50,7 @@ En un proyecto de Gradle se debe agregar lo siguiente:
 > Una vez instaladas las dependencias vamos a descargar las dependencias 
 
 ***
-
-> 2. Descarga de dependencia de rxjava
+2. Descarga de dependencia de rxjava
 ![desc](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/4-9.png)
 
 ***
