@@ -20,8 +20,20 @@ Reaccionan a los usuarios (Responsivos): aseguran la calidad del servicio cumpli
 * **Reaccionan a los eventos (Orientados a mensajes):** los sistemas establecen interacciones basadas en el intercambio de mensajes de manera asíncrona, para garantizar un acoplamiento flojo.
 
 ***
+***
 
-**Beneficios de la programación reactiva**
+Este paradigma tiene dos fines principales:
+1. Propagar los cambios en un sistema requiriendo la menor cantidad de esfuerzo.
+2. Hacer más sencillo el trabajar con flujos asíncronos de datos.
+
+# Evolución
+El modelo de programación reactiva ha evolucionado de manera significativa desde su concepción en 2010. Las librerías que lo implementan se clasifican en generaciones de acuerdo a su grado de madurez:
+* **Generación 0:** java.util.Observable/Observer proporcionaban la base de uso del patrón Observer del Gang of Four. Tienen los inconvenientes de su simplicidad y falta de opciones de composición.
+* **1ª Generación:** en 2010 Microsoft publica RX.NET, que en 2013 sería portado a entorno Java a través de la librería RxJava. Evolucionó el concepto de Observable/Observer incorporando la composición de operaciones, pero presentaba limitaciones arquitectónicas.
+* **2ª Generación:** se solucionan los problemas de backpressure y se introducen dos nuevas interfaces: Subscriber y Producer.
+* **3ª y 4ª Generación:** se caracterizan principalmente por haber eliminado la incompatibilidad entre las múltiples librerías del ecosistema reactive a través de la adopción de la especificación Reactive Streams, que fija dos clases base Publisher y Subscriber. Entran dentro de esta generación proyectos como RxJava 2.x, Project Reactor y Akka Streams.
+
+# **Beneficios de la programación reactiva**
 
 > 
 * _**Escalabilidad**_
