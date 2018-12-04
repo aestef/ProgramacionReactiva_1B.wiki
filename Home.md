@@ -11,7 +11,7 @@ Conocer el funcionamiento de la Programación Reactiva y donde se aplica.
 * Usar Reactive Extensions (Rx) en Java para componer y consumir secuencias de datos.
 * Realizar un instructivo  explicando la funcionalidad de la programación reactiva.
 
-> ## *Introducción*
+![intro](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/Imagen4-2.png)
 
 Los orígenes de la programación reactiva probablemente se remontan a la década de 1970 o incluso antes, por lo que no hay nada nuevo acerca de la idea, pero ahora está resonando en la empresa moderna. Esta resonancia ha llegado al mismo tiempo que el auge de los microservicios y la ubicuidad de los procesadores multi-core. Estos cambios están sucediendo porque los requisitos de las aplicaciones han cambiado drásticamente en los últimos años. Hace solo unos años, una aplicación grande tenía decenas de servidores, segundos de tiempo de respuesta, horas de mantenimiento sin conexión y gigabytes de datos [1]. 
 
