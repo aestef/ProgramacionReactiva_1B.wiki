@@ -11,11 +11,9 @@ La programación reactiva es un paradigma de programación orientado al flujo de
 * **Schedulers:** componente que administra la concurrencia. Se encarga de indicarle a los Observables y Observers en qué hilo (thread) deben ejecutarse.
 
 ![P-reactiva](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/Imagen4-4.png)
-
+> 
 Su concepción y evolución ha ido ligada a la publicación del **Manifiesto Reactivo** [3], que establece los principios de los sistemas reactivos, mismos que son:
 Reaccionan a los usuarios (Responsivos): aseguran la calidad del servicio cumpliendo unos tiempos de respuesta establecidos.
-
-***
 
 * **Reaccionan a los fallos (Resilientes):** se debe aplicar tanto un diseño como arquitectura adecuados para garantizar la capacidad de respuesta ante cualquier evento, incluso cuando se enfrentan a situaciones de error.
 * **Reaccionan a la carga (Elásticos):** calidad de respuesta ante aumentos en la carga de trabajo.
@@ -23,7 +21,7 @@ Reaccionan a los usuarios (Responsivos): aseguran la calidad del servicio cumpli
 
 ***
 
-* **Beneficios de la programación reactiva**
+**Beneficios de la programación reactiva**
 
 > 
 * _**Escalabilidad**_
