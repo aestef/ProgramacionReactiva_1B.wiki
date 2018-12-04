@@ -9,6 +9,7 @@ Las 2 clases principales son: Observable y Subscriber.
 * Un Observable puede tener varios Subscribers, y cada elemento emitido por el Observable, será enviado al método _**Subscriber.onNext()**_ para ser "usado en lo que se requiera".
 * Una vez que un Observable ha terminado de emitir elementos, invocará al método _**Subscriber.onCompleted().**_ O en caso que haya ocurrido algún error, el Observable invocará el método _**Subscriber.onError()**_.
 
+![i/r](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/4-8.png)
 
 ## Versiones
 
