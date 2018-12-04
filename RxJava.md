@@ -13,4 +13,4 @@ Las 2 clases principales son: Observable y Subscriber.
 
 ## Versiones
 ![VERSIONES](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/4-7.PNG)
-
+*** A continuación un [Ejemplo](https://github.com/aestef/ProgramacionReactiva_1B/wiki/No-reactivo---Reactivo) 
