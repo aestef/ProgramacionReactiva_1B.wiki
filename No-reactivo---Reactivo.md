@@ -47,7 +47,9 @@ Comenzaremos por convertir nuestros datos a un flujo de datos, para esto nos ayu
 En un proyecto de Gradle se debe agregar lo siguiente:
 ![gradle](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/gradle.PNG)
 
-Una vez instaladas las dependencias vamos a descargar las dependencias 
+> Una vez instaladas las dependencias vamos a descargar las dependencias 
+
+***
 
 > 2. Descarga de dependencia de rxjava
 ![desc](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/4-9.png)
