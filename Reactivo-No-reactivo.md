@@ -2,7 +2,8 @@ No reactivo
 
 Para comenzar vamos a ver un ejemplo de algo que no es reactivo. Comencemos por un arreglo de datos String:
 
-`package com.mycompany.ejemplo1;
+`
+package com.mycompany.ejemplo1;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -24,4 +25,5 @@ public class Parte1 {
     }
 
 }
+
 `
