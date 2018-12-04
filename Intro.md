@@ -1,6 +1,6 @@
 **Introducción**
 
-![JAVA_RX](https://www.google.com.ec/url?sa=i&source=images&cd=&ved=2ahUKEwjwl9e6-oTfAhUwwVkKHZC2DTIQjRx6BAgBEAU&url=https%3A%2F%2Fblog.gojekengineering.com%2Fmulti-threading-like-a-boss-in-android-with-rxjava-2-b8b7cf6eb5e2&psig=AOvVaw1reFTtvxQ_4jRlZhoxvgny&ust=1543971035097105)
+![RX_JAVA](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/1_HDxfd3bSPwgdQ9A3TthVYA.png)
 
 Los orígenes de la programación reactiva probablemente se remontan a la década de 1970 o incluso antes, por lo que no hay nada nuevo acerca de la idea, pero ahora está resonando en la empresa moderna. Esta resonancia ha llegado al mismo tiempo que el auge de los microservicios y la ubicuidad de los procesadores multi-core. Estos cambios están sucediendo porque los requisitos de las aplicaciones han cambiado drásticamente en los últimos años. Hace solo unos años, una aplicación grande tenía decenas de servidores, segundos de tiempo de respuesta, horas de mantenimiento sin conexión y gigabytes de datos [1]. 
 
