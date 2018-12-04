@@ -47,4 +47,29 @@ Una vez instaladas las dependencias vamos a descargar las dependencias
 
 Una de las ventajas de usar las RxJava es que podemos suscribirnos usando Subscribe especificando únicamente las acciones que vamos a realizar cada vez que se llame al método “call”.
 
-Ahora vamos a crear un Observable y subscribirnos a el. Ver [EJEMPLO1](https://github.com/aestef/ProgramacionReactiva_1B/wiki/Reactivo-No-reactivo)
+Ahora vamos a crear un Observable y subscribirnos a él, como se puede observar en el siguiente código
+```java
+package com.mycompany.ejemplo1;
+import java.util.Arrays;
+import rx.Observable;
+import rx.functions.Action1;
+
+/**
+ *
+ * @author 
+ */
+public class Parte2 {
+
+    public static void main(String[] args) {
+
+        Observable<String> o = Observable.from(Arrays.asList("hola", "que", "tal"));
+
+        o.subscribe(new Action1<String>() {
+
+            public void call(String arg0) {
+                System.out.println(arg0);
+            }
+        });
+    }
+}
+```
