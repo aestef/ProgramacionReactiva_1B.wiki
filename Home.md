@@ -1,6 +1,5 @@
-![titulo](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/Imagen3.png) 
+![tittle](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/Imagen4.png) 
 
-![titulo](https://www.dropbox.com/s/juclwe7867kgtu0/Captura%20de%20pantalla%202018-11-20%2023.00.11.png)
 
 >  *Objetivo General:*
 
