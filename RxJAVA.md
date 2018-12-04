@@ -2,15 +2,4 @@ RxJava es una implementación de Java VM de ReactiveX (Reactive Extensions), se 
 
 ## Versiones
 
-Versión
-Estado
-Última versión estable
-Fecha de lanzamiento
-1.x
-Estable
-1.3.0
-2017-05-05
-2.x
-Estable
-2.1.1
-2017-06-21
+![VERSIONES](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/4-7.PNG)
