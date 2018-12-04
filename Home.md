@@ -2,9 +2,13 @@
 
 ![objetivos](https://github.com/aestef/ProgramacionReactiva_1B/blob/master/recursos/Imagen4-1.png)
 
->  *Objetivo General:*
+>  *## Objetivo General:*
+Conocer el funcionamiento de la Programación Reactiva y donde se aplica.
 
-Conocer el funcionamiento de la Programación Reactiva y en donde se aplica y realizar un tutorial explicando la funcionalidad de la programación reactiva.
+>  *## Objetivos específicos:*
+* Conocer cómo se maneja el flujo de datos para aplicaciones receptivas.
+* Usar Reactive Extensions (Rx) en Java para componer y consumir secuencias de datos.
+* Realizar un instructivo  explicando la funcionalidad de la programación reactiva.
 
 > *Introducción*
 
